@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://smaranballa.github.io/smaran-portfolio/sitemap.xml

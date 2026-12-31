@@ -1,18 +1,60 @@
 <!doctype html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" href="/smaran-portfolio/favicon-32.png" type="image/png" sizes="32x32" />
     <link rel="icon" href="/smaran-portfolio/favicon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="/smaran-portfolio/apple-touch-icon.png" />
-    <meta name="theme-color" content="#07579e" />
+    <meta name="theme-color" content="#F4F1EA" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Smaran Balla — Digital Growth Partner</title>
-    <meta name="description" content="Social media management, paid advertising, and websites for businesses ready to get found, earn trust, and generate more enquiries." />
+    <title>Smaran Balla — Digital Growth Partner | Bengaluru</title>
+    <meta
+      name="description"
+      content="Independent digital growth partner in Bengaluru helping businesses across industries grow through bespoke websites, social media, local SEO, paid ads, and WhatsApp lead capture."
+    />
+    <link rel="canonical" href="https://smaranballa.github.io/smaran-portfolio/" />
     <meta property="og:title" content="Smaran Balla — Digital Growth Partner" />
-    <meta property="og:description" content="Social media management, paid advertising, and websites for businesses ready to get found, earn trust, and generate more enquiries." />
+    <meta
+      property="og:description"
+      content="Bespoke websites, social media management, local SEO, paid ads, and WhatsApp lead systems built to turn attention into real enquiries."
+    />
     <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://smaranballa.github.io/smaran-portfolio/" />
     <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Smaran Balla — Digital Growth Partner" />
+    <meta
+      name="twitter:description"
+      content="Independent digital growth partner in Bengaluru — websites, paid ads, social media, SEO & lead capture."
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ProfessionalService",
+        "name": "Smaran Balla — Digital Growth Partner",
+        "description": "Independent digital growth partner helping businesses establish and grow their online presence through website design and development, social media management, local SEO, paid advertising, and WhatsApp lead capture.",
+        "url": "https://smaranballa.github.io/smaran-portfolio/",
+        "email": "smaranballa@gmail.com",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Bengaluru",
+          "addressRegion": "Karnataka",
+          "addressCountry": "IN"
+        },
+        "areaServed": "IN",
+        "sameAs": ["https://www.linkedin.com/in/smaranballa/"],
+        "serviceType": [
+          "Website Design and Development",
+          "Website Redesign",
+          "Social Media Management",
+          "Search Engine Optimization",
+          "Local SEO",
+          "Google Ads",
+          "Meta Ads",
+          "Lead Capture and WhatsApp Integration",
+          "Analytics and Reporting"
+        ]
+      }
+    </script>
     <script>
       // Restore path after GitHub Pages 404.html redirect (see public/404.html).
       (function () {
@@ -23,14 +65,30 @@
             history.replaceState(null, '', redirect);
           }
         }
+        // Apply saved theme immediately to avoid flash.
+        try {
+          var savedTheme = localStorage.getItem('sb-theme');
+          if (savedTheme === 'dark' || savedTheme === 'light') {
+            document.documentElement.setAttribute('data-theme', savedTheme);
+            var metaTheme = document.querySelector('meta[name="theme-color"]');
+            if (metaTheme) metaTheme.setAttribute('content', savedTheme === 'dark' ? '#07090F' : '#F4F1EA');
+          } else {
+            document.documentElement.setAttribute('data-theme', 'light');
+          }
+        } catch (e) {
+          document.documentElement.setAttribute('data-theme', 'light');
+        }
       })();
     </script>
-    <link rel="preload" href="/smaran-portfolio/outfit.ttf" as="font" type="font/ttf" crossorigin>
+    <link rel="preload" href="/smaran-portfolio/outfit.ttf" as="font" type="font/ttf" crossorigin />
     <style>@font-face{font-family:Outfit;src:url(/smaran-portfolio/outfit.ttf)format("truetype");font-weight:100 900;font-style:normal;font-display:swap}</style>
-    <script type="module" crossorigin src="/smaran-portfolio/assets/index-_VnYUZLz.js"></script>
-    <link rel="stylesheet" crossorigin href="/smaran-portfolio/assets/index-CKGYvym5.css">
+    <script type="module" crossorigin src="/smaran-portfolio/assets/index-CGhNaWsH.js"></script>
+    <link rel="modulepreload" crossorigin href="/smaran-portfolio/assets/rolldown-runtime-3_BB9ymo.js">
+    <link rel="modulepreload" crossorigin href="/smaran-portfolio/assets/motion-vendor-daNJkCeV.js">
+    <link rel="modulepreload" crossorigin href="/smaran-portfolio/assets/three-vendor-DXhX6coI.js">
+    <link rel="stylesheet" crossorigin href="/smaran-portfolio/assets/index-BXgVAg1C.css">
   </head>
-  <body class="bg-[#F6F9FD] text-[#101F33] antialiased selection:bg-[#102841] selection:text-[#F6F9FD]">
+  <body class="antialiased">
     <div id="root"></div>
   </body>
 </html>
